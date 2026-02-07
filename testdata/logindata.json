@@ -1,0 +1,14 @@
+[
+    {
+        "testName": "Login with valid credentials",
+        "username": "naveen@abc",
+        "password": "test@123",
+        "expected": "Login successful"
+    },
+    {
+        "testName": "Login with invalid credentials",
+        "username": "invalid@abc",
+        "password": "wrongpassword",
+        "expected": "Login failed"
+    }
+]
